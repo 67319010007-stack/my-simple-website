@@ -1,3 +1,3 @@
-documet.getElementByID('myButton').addEventListener('click', function() ){
-    alert('Buttom clicked! Github actions rocks!');
-})
+document.getElementById('myButton').addEventListener('click', function() {
+    alert('Button clicked! Github Actions rocks!');
+});
